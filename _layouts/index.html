@@ -1,0 +1,65 @@
+---
+layout: default
+---
+{%- comment -%} Home page. Texts: _data/index.yml {%- endcomment -%}
+{%- assign l = page.lang -%}
+{%- assign t = site.data.index -%}
+            <!-- Hero Section with Photo and Bio -->
+            <section class="hero-section">
+                <div class="hero-photo">
+                    <img src="{{ '/photos/photo_ips_m.jpg' | relative_url }}" alt="Isabeau Prémont-Schwarz" style="width:10em;">
+                </div>
+                <div class="hero-bio">
+                    <h1 style="line-height:70%;">Isabeau Prémont-Schwarz</h1>
+                    <p style="color: #999999">[i.za.bo pʁe.mɔ̃ ʃwɒɹt͡s]</p>
+
+                    <p><strong>{{ t.assistant_prof[l] }}</strong></p>
+                    <p><a href="https://www.fsg.ulaval.ca/departements/departement-dinformatique-et-de-genie-logiciel" target="_blank">{{ t.dept_laval[l] }}</a></p>
+                    <p><a href="https://www.ulaval.ca/" target="_blank">Université Laval</a></p>
+
+                    <p><strong>{{ t.adjunct_prof[l] }}</strong></p>
+                    <p><a href="https://www.cs.mcgill.ca/" target="_blank">{{ t.school_mcgill[l] }}</a></p>
+                    <p><a href="https://www.mcgill.ca/" target="_blank">McGill</a></p>
+                    <p><a href="https://ivado.ca/" target="_blank"><strong>{{ t.ivado_prof[l] }}</strong></a></p>
+
+                    <p><strong>{{ t.member_of[l] }}</strong></p>
+                    {%- for link in t.memberships %}
+                    <p><a href="{{ link.url }}" target="_blank">{% if link.label.en %}{{ link.label[l] }}{% else %}{{ link.label }}{% endif %}</a></p>
+                    {%- endfor %}
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="content-section">
+                <h2>{{ t.about_title[l] }}</h2>
+                <p>{{ t.about[l] }}</p>
+            </section>
+
+            {% comment %} News Section — to enable: remove this comment tag and its end tag, and uncomment "news" in _data/index.yml
+            <section class="content-section">
+                <h2>{{ t.news_title[l] }}</h2>
+                <ul class="news-list">
+                    {%- for item in t.news %}
+                    <li><strong>({{ item.date }})</strong> <span>{{ item[l] }}</span></li>
+                    {%- endfor %}
+                </ul>
+            </section>
+            {% endcomment %}
+
+            <!-- Contact Section -->
+            <section class="content-section">
+                <h2>{{ t.contact_title[l] }}</h2>
+                <div class="contact-grid">
+                    <div>
+                        <p><strong>{{ t.email_label[l] }}</strong> {{ t.email[l] }}</p>
+                        <p><strong>{{ t.office_label[l] }}</strong> {{ t.office[l] }}</p>
+                        <p><strong>{{ t.phone_label[l] }}</strong> {{ t.phone }}</p>
+                    </div>
+                    <div>
+                        <p><strong>{{ t.links_label[l] }}</strong></p>
+                        {%- for link in t.links %}
+                        <p><a href="{{ link.url }}" target="_blank">{% if link.label.en %}{{ link.label[l] }}{% else %}{{ link.label }}{% endif %}</a></p>
+                        {%- endfor %}
+                    </div>
+                </div>
+            </section>

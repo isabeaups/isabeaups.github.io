@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Teaching - Isabeau Prémont-Schwarz" data-fr="Enseignement - Isabeau Prémont-Schwarz">Teaching - Isabeau Prémont-Schwarz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <button id="lang-en" class="lang-btn active" onclick="switchLanguage('en')">EN</button>
+        <button id="lang-fr" class="lang-btn" onclick="switchLanguage('fr')">FR</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-title">
+                <span data-en="Isabeau Prémont-Schwarz" data-fr="Isabeau Prémont-Schwarz">Isabeau Prémont-Schwarz</span>
+            </a>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+                <li><a href="research.html" data-en="Research" data-fr="Recherche">Research</a></li>
+                <li><a href="team.html" data-en="Team" data-fr="Équipe">Team</a></li>
+                <li><a href="teaching.html" class="active" data-en="Teaching" data-fr="Enseignement">Teaching</a></li>
+                <li><a href="prospective.html" data-en="Prospective Students" data-fr="Futur(e)s étudiant(e)s">Prospective Students</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <h1 data-en="Teaching" data-fr="Enseignement">Teaching</h1>
+
+            <!-- Teaching Philosophy -->
+<!--            <section class="content-section">
+                <h2 data-en="Teaching Philosophy" data-fr="Philosophie d'enseignement">Teaching Philosophy</h2>
+                <p data-en="[Describe your approach to teaching, what you believe is important in education, how you engage students, etc.]"
+                   data-fr="[Décrivez votre approche de l'enseignement, ce que vous croyez important dans l'éducation, comment vous engagez les étudiants, etc.]">
+                    [Describe your approach to teaching, what you believe is important in education, how you engage students, etc.]
+                </p>
+            </section>-->
+
+            <!-- Current Courses -->
+            <section class="content-section">
+                <div class="heading-with-logo">
+                <h2 data-en="Université Laval Courses" data-fr="Cours à l'Université Laval">Université Laval Courses</h2>
+                <img src="/logos/universite-laval.png" class="university-logo" alt="Université Laval logo"/>
+                </div>
+
+                <div class="course-item">
+                    <h3>IFT-1004: <span data-en="Algorithms and Programming" data-fr="Algorithmique et programmation">Algorithms and Programming</span></h3>
+                    <p data-en="Undergrad introductory Python programming course."
+                       data-fr="Cours de premier cycle d'introduction à la programmation en Python.">
+                        Undergrad introductory Python programming course.
+                    </p>
+                    <p><a href="https://www.ulaval.ca/etudes/cours/ift-1004-algorithmique-et-programmation" data-en="Info." data-fr="Info.">Info.</a></p>
+                    <ul class="simple-list">
+                    <li><a href="https://sitescours.monportail.ulaval.ca/ena/site/accueil?idSite=182662" data-en="W26 Course website →" data-fr="Site du cours H26 →">Course website →</a></li>
+                    </ul>
+                </div>
+
+<!--                <div class="course-item">
+                    <h3>IFT-XXXX: <span data-en="[Course Name]" data-fr="[Nom du cours]">[Course Name]</span></h3>
+                    <p data-en="[Course description, level (undergraduate/graduate), topics covered]"
+                       data-fr="[Description du cours, niveau (premier cycle/cycles supérieurs), sujets couverts]">
+                        [Course description, level (undergraduate/graduate), topics covered]
+                    </p>
+                    <p><a href="#" data-en="Course website →" data-fr="Site du cours →">Course website →</a></p>
+                </div>-->
+            </section>
+
+            <!-- Past Courses -->
+            <section class="content-section">
+                <div class="heading-with-logo">
+                <h2 data-en="McGill Courses" data-fr="Cours à McGill">McGill Courses</h2>
+                <img src="/logos/mcgill.jpg" class="university-logo" alt="logo McGill">
+                </div>
+            <h3 data-en="Applied Machine Learning" data-fr="Apprentissage automatique appliqué">Applied Machine Learning</h3>
+            <ul class="simple-list">
+	 		<li> <a href="https://www.cs.mcgill.ca/~isabeau/COMP551/F24/index.html"><b>Syllabus for COMP 551 - Fall 2024</b></a>
+			</li>
+	 		<li> <a href="https://www.cs.mcgill.ca/~yueli/teaching/COMP551_Winter2024/comp551_winter2024.html"><b>Syllabus for COMP 551 - Winter 2024</b></a>
+			</li>
+	 		<li> <a href="https://www.cs.mcgill.ca/~isabeau/COMP551/F23/index.html"><b>Syllabus for COMP 551 - Fall 2023</b></a>
+			</li>
+		  </ul>
+        <h3 data-en="Reinforcement Learning" data-fr="Apprentissage par renforcement">Reinforcement Learning</h3>
+		<ul class="simple-list">
+			<li> <a href="https://cs.mcgill.ca/~comp579/W25/"><b>Syllabus for COMP 579 - Winter 2025</b></a>
+			</li>
+	 		<li> <a href="https://cs.mcgill.ca/~comp579/W24/"><b>Syllabus for COMP 579 - Winter 2024</b></a>
+			</li>
+
+		</ul>
+        <h3 data-en="Computer Programming for Physical Sciences and Engineering" data-fr="Programmation pour les sciences et le génie">Computer Programming for Physical Sciences and Engineering</h3>
+ 		<ul class="simple-list">
+                <li> <a href="https://mycourses2.mcgill.ca/d2l/home/770994"><b>Syllabus for COMP 208 - Winter 2025</b></a>
+			</li>
+	 		<li> <a href="https://mycourses2.mcgill.ca/d2l/home/741376"><b>Syllabus for COMP 208 - Fall 2024</b></a>
+			</li>
+        </ul>
+            </section>
+
+            <!-- Office Hours -->
+<!--            <section class="content-section">
+                <h2 data-en="Office Hours" data-fr="Heures de bureau">Office Hours</h2>
+                <p><strong data-en="When:" data-fr="Quand :">When:</strong> 
+                    <span data-en="[Day] from [Time] to [Time]" data-fr="[Jour] de [Heure] à [Heure]">[Day] from [Time] to [Time]</span>
+                </p>
+                <p><strong data-en="Where:" data-fr="Où :">Where:</strong> 
+                    <span data-en="[Building], Room [XXX]" data-fr="[Pavillon], Local [XXX]">[Building], Room [XXX]</span>
+                </p>
+                <p data-en="Or by appointment - please email me to schedule a meeting."
+                   data-fr="Ou sur rendez-vous - veuillez m'écrire pour planifier une rencontre.">
+                    Or by appointment - please email me to schedule a meeting.
+                </p>
+            </section>-->
+
+            <!-- Teaching Resources (Optional) -->
+<!--            <section class="content-section">
+                <h2 data-en="Teaching Resources" data-fr="Ressources pédagogiques">Teaching Resources</h2>
+                <p data-en="[Optional: Links to lecture notes, tutorials, code repositories, etc.]"
+                   data-fr="[Optionnel : Liens vers des notes de cours, tutoriels, dépôts de code, etc.]">
+                    [Optional: Links to lecture notes, tutorials, code repositories, etc.]
+                </p>
+            </section>-->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Isabeau Prémont-Schwarz</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

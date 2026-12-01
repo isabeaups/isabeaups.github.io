@@ -1,0 +1,174 @@
+# Team page (_layouts/team.html).
+#
+# To add a person, copy an entry in "groups" and edit it. Fields:
+#   name          (required)
+#   photo         path to the photo, e.g. /photos/name.jpg
+#   url           personal page / LinkedIn (omit for no link)
+#   cosupervisor  name + url (shows "Co-supervised with: …")
+#   note          en / fr  (e.g. program, current position)
+#   research      en / fr  (shown after "Research Areas:")
+
+title:
+  en: Team - Isabeau Prémont-Schwarz
+  fr: Équipe - Isabeau Prémont-Schwarz
+heading:
+  en: Team
+  fr: Équipe
+
+labels:
+  research_areas:
+    en: "Research Areas:"
+    fr: "Domaines de recherche :"
+  cosupervised:
+    en: "Co-supervised with:"
+    fr: "Co-tutelle avec :"
+
+# ---------- Principal investigator ----------
+pi_title:
+  en: Principal Investigator
+  fr: Chercheur principal
+pi:
+  name: Isabeau Prémont-Schwarz
+  photo: /photos/photo_ips_m.jpg
+  position:
+    en: Assistant Professor
+    fr: Professeur adjoint
+  affiliation:
+    en: Department of Computer Science and Software Engineering, Université Laval
+    fr: Département d'informatique et de génie logiciel, Université Laval
+  # research:
+  #   en: "[Your research areas]"
+  #   fr: "[Vos domaines de recherche]"
+
+# ---------- Current members ----------
+groups:
+  # - title:
+  #     en: Postdoctoral Researchers
+  #     fr: Chercheurs postdoctoraux
+  #   members:
+  #     - name: "[Postdoc Name]"
+  #       photo: https://via.placeholder.com/150/667eea/FFFFFF?text=Postdoc
+  #       research:
+  #         en: "[Research areas]"
+  #         fr: "[Domaines de recherche]"
+
+  - title:
+      en: PhD Students
+      fr: Étudiant(e)s au doctorat
+    members:
+      - name: Varun Dhanraj
+        photo: /photos/varun_dhanraj.jpg
+        url: https://www.linkedin.com/in/varun-dhanraj
+        # cosupervisor:
+        #   name: François Pomerleau
+        #   url: https://norlab.ulaval.ca/people/f_pomerleau/
+        research:
+          en: Combinatorial Generalization, Neuro-Symbolic Representations
+          fr: Généralisation combinatoire, représentations neuro-symboliques
+      - name: Luc Coupal
+        photo: /photos/luc_coupal.png
+        url: https://www.linkedin.com/in/luc-coupal/
+        cosupervisor:
+          name: François Pomerleau
+          url: https://norlab.ulaval.ca/people/f_pomerleau/
+        research:
+          en: Robotics, Time Series
+          fr: Robotique, séries chronologiques
+      # - name: Javad Khorramdel
+      #   photo: /photos/javad.png
+      #   research:
+      #     en: Reinforcement Learning, Generalization in Reinforcement Learning
+      #     fr: Apprentissage par renforcement, généralisation en apprentissage par renforcement
+      # - name: "[Student Name]"
+      #   photo: https://via.placeholder.com/150/667eea/FFFFFF?text=PhD+3
+      #   note:
+      #     en: (Fast Tracked from Masters)
+      #     fr: (Transfert direct de la maîtrise)
+      #   research:
+      #     en: "[Research areas]"
+      #     fr: "[Domaines de recherche]"
+
+  - title:
+      en: Master's Students
+      fr: Étudiant(e)s à la maîtrise
+    members:
+      - name: Melisa Civelekoğlu
+        photo: /photos/melisa.jpeg
+        url: https://www.linkedin.com/in/melisa-civelekoglu/
+        research:
+          en: Combinatorial Generalization, Tensor Representations
+          fr: Généralisation combinatoire, représentations tensorielles
+      - name: Élodie Côté-Gauthier
+        photo: /photos/elodie.jpeg
+        url: https://www.linkedin.com/in/%C3%A9lodie-c%C3%B4t%C3%A9-gauthier-elodiecg0318-8005752a1/
+        cosupervisor:
+          name: Doina Precup
+          url: https://www.cs.mcgill.ca/~dprecup/
+        research:
+          en: Reinforcement Learning, HRL, Successor Features, Eigen-options
+          fr: Apprentissage par renforcement, apprentissage par renforcement hiérarchique, attributs successifs, options-propres
+      - name: Marc-Antoine Samson
+        photo: /photos/ma_samson.jpg
+        url: https://www.linkedin.com/in/marc-antoine-samson-881935247/
+        note:
+          en: Professional Masters in Electrical Engineering
+          fr: Maîtrise professionnelle en génie électrique
+        research:
+          en: NeuroAI, Object learning through temporal data
+          fr: IA neuro-inspiré, apprentissage d'objet via des données temporelles
+
+  - title:
+      en: Undergraduate Students
+      fr: Étudiant(e)s au bac
+    members:
+      - name: Samy Mammeri
+        photo: /photos/samy.jpg
+        note:
+          en: "Currently: Research Fellow at OpenAI"
+          fr: "Actuellement: Research Fellow à OpenAI"
+        research:
+          en: Open-endedness, open-ended learning
+          fr: Systèmes ouverts, apprentissage sans-bornes
+      - name: Zhiheng Zhu
+        photo: /photos/zhiheng_zhu.jpg
+        research:
+          en: Optimization in ML
+          fr: Optimisation en apprentissage automatique
+
+# ---------- Alumni ----------
+alumni_title:
+  en: Alumni and their next step
+  fr: Anciens étudiants et leur prochaine étape
+# Each alumnus: name, url (optional), details (shown after the name), next (en / fr)
+alumni:
+  # - title:
+  #     en: Postdocs
+  #     fr: Chercheurs postdoctoraux
+  #   people:
+  #     - name: "[Alumnus Name]"
+  #       details: "([Start Year] - [End Year])"
+  #       next:
+  #         en: "[Current Position] at [Institution]"
+  #         fr: "[Poste actuel] à [Institution]"
+  # - title:
+  #     en: PhD Students
+  #     fr: Étudiants au doctorat
+  #   people: []
+  - title:
+      en: Master's Students
+      fr: Étudiants à la maîtrise
+    people:
+      - name: Nicolas Leblanc
+        details: Poly Mtl – (2024 - 2025)
+        next:
+          en: Quantitative Analyst at MAG Energy Solutions
+          fr: Analyste quantitatif à MAG Energy Solutions
+  # - title:
+  #     en: Interns/RAs
+  #     fr: Stagiaires/Assistants de recherche
+  #   people:
+  #     - name: "[Alumnus Name]"
+  #       details: "([Start Date] - [End Date])"
+  #       next:
+  #         en: Back to [Institution]
+  #         fr: Retour à [Institution]

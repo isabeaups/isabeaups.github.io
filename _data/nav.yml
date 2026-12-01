@@ -1,0 +1,16 @@
+# Navigation menu. "page" must match the layout name of the page (_layouts/<page>.html).
+- page: index
+  en: Home
+  fr: Accueil
+- page: research
+  en: Research
+  fr: Recherche
+- page: team
+  en: Team
+  fr: Équipe
+- page: teaching
+  en: Teaching
+  fr: Enseignement
+- page: prospective
+  en: Prospective Students
+  fr: Futur(e)s étudiant(e)s

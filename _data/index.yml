@@ -1,0 +1,104 @@
+# Texts of the home page (_layouts/index.html). Each entry: en / fr.
+
+title:
+  en: Isabeau Prémont-Schwarz - Université Laval
+  fr: Isabeau Prémont-Schwarz - Université Laval
+
+# ---------- Hero / affiliations ----------
+assistant_prof:
+  en: Assistant Professor
+  fr: Professeur adjoint
+dept_laval:
+  en: Department of Computer Science and Software Engineering
+  fr: Département d'informatique et de génie logiciel
+adjunct_prof:
+  en: Adjunct Professor
+  fr: Professeur associé
+school_mcgill:
+  en: School of Computer Science
+  fr: École d'informatique
+ivado_prof:
+  en: IVADO Professor
+  fr: Professeur IVADO
+member_of:
+  en: Member of
+  fr: Membre de
+# Lists of links (also used in the Contact section). "label" can be a single
+# string (same in both languages) or have en / fr.
+memberships:
+  - url: https://graal.fsg.ulaval.ca/
+    label: GRAAL
+  - url: https://iid.ulaval.ca/
+    label: Institut intelligence et données (IID)
+  - url: https://mila.quebec/
+    label:
+      en: Mila – Québec AI Institute
+      fr: Mila – Institut québécois d'intelligence artificielle
+
+# ---------- About ----------
+about_title:
+  en: About me
+  fr: À propos de moi
+about:
+  en: I work in Machine Learning and Reinforcement Learning and am particularly interested in Neuro-inspired AI. One particular focus of mine at the moment is out of distribution generalization.
+  fr: Je travaille en apprentissage automatique et en apprentissage par renforcement et je suis particulièrement intéressé par l'IA inspirée de la neuroscience. Un sujet sur lequel je me concentre en ce moment est la généralisation hors distribution.
+
+# ---------- News (section disabled in _layouts/index.html) ----------
+news_title:
+  en: News
+  fr: Nouvelles
+# news:
+#   - date: Month Year
+#     en: News item in English
+#     fr: Nouvelle en français
+
+# ---------- Contact ----------
+contact_title:
+  en: Contact
+  fr: Contact
+email_label:
+  en: "Email:"
+  fr: "Courriel :"
+email:
+  en: firstname.lastname@ift.ulaval.ca
+  fr: prénom.nom@ift.ulaval.ca
+office_label:
+  en: "Office:"
+  fr: "Bureau :"
+office:
+  en: Adrien-Pouliot Building, Room 3947
+  fr: Pavillon Adrien-Pouliot, Local 3947
+phone_label:
+  en: "Phone:"
+  fr: "Téléphone :"
+phone: +1 (418) 656-2131
+links_label:
+  en: "Links:"
+  fr: "Liens :"
+links:
+  - url: https://www.semanticscholar.org/author/Isabeau-Pr'emont-Schwarz/1403769483
+    label: Semantic Scholar
+  # - url: "#"
+  #   label: GitHub
+  - url: https://www.linkedin.com/in/isabeau-pr%C3%A9mont-schwarz/
+    label: LinkedIn
+  - url: https://www.cs.mcgill.ca/~isabeau/
+    label:
+      en: Old website
+      fr: Ancien site web
+  - url: https://graal.fsg.ulaval.ca/
+    label: GRAAL
+  - url: https://iid.ulaval.ca/
+    label: Institut intelligence et données (IID)
+  - url: https://mila.quebec/
+    label:
+      en: Mila – Québec AI Institute
+      fr: Mila – Institut québécois d'intelligence artificielle
+  - url: https://ivado.ca/
+    label:
+      en: IVADO
+      fr: Institut de valorisation des données – IVADO
+  - url: https://www.unique.quebec/
+    label:
+      en: Unifying Neuroscience and AI – Québec
+      fr: Union Neurosciences et IA – Québec

@@ -1,0 +1,40 @@
+---
+layout: default
+---
+{%- comment -%} Prospective Students page. Texts: _data/prospective.yml {%- endcomment -%}
+{%- assign l = page.lang -%}
+{%- assign t = site.data.prospective -%}
+            <h1>{{ t.heading[l] }}</h1>
+
+            <!-- Recruiting Status -->
+            <section class="content-section">
+                <div class="recruiting-banner">
+                    <h2>🎓 {{ t.recruiting_title[l] }}</h2>
+                    <p>{{ t.recruiting_text[l] }}</p>
+                </div>
+            </section>
+
+            <!-- What I Look For -->
+            <section class="content-section">
+                <h2>{{ t.look_for_title[l] }}</h2>
+                <ul class="simple-list">
+                    {%- for item in t.look_for %}
+                    <li>{{ item[l] }}</li>
+                    {%- endfor %}
+                </ul>
+            </section>
+
+            <!-- Application details (Markdown) -->
+            <section class="content-section">
+{{ t.details[l] | markdownify }}
+            </section>
+
+            <!-- Important Links -->
+            <section class="content-section">
+                <h2>{{ t.links_title[l] }}</h2>
+                <ul class="simple-list">
+                    {%- for link in t.links %}
+                    <li><a href="{{ link.url }}" target="_blank">{{ link.label[l] }}</a></li>
+                    {%- endfor %}
+                </ul>
+            </section>

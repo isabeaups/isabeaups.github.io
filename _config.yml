@@ -1,0 +1,5 @@
+# Jekyll configuration — GitHub Pages builds the site automatically on each push.
+title: Isabeau Prémont-Schwarz
+markdown: kramdown
+exclude:
+  - README.md

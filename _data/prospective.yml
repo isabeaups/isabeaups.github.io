@@ -1,0 +1,225 @@
+# Prospective Students page (_layouts/prospective.html). Each entry: en / fr.
+# "details" is Markdown. Keep a blank line before each list, and write
+# links as [text](url) or <url>.
+
+title:
+  en: Prospective Students - Isabeau Prémont-Schwarz
+  fr: Futurs étudiants - Isabeau Prémont-Schwarz
+heading:
+  en: Prospective Graduate Students
+  fr: Futurs étudiants aux cycles supérieurs
+
+# ---------- Recruiting banner ----------
+recruiting_title:
+  en: I am recruiting!
+  fr: Je recrute !
+recruiting_text:
+  en: I am currently looking for motivated PhD and Master's students to join my research group.
+  fr: Je recherche actuellement des étudiants motivés au doctorat et à la maîtrise pour rejoindre mon groupe de recherche.
+
+# ---------- What I look for ----------
+look_for_title:
+  en: What I Look For
+  fr: Ce que je recherche
+look_for:
+  - en: Strong background in mathematics
+    fr: Solide formation en mathématiques
+  - en: Programming experience (Python, PyTorch or JAX)
+    fr: Expérience en programmation (Python, PyTorch ou JAX)
+  - en: Curiosity and passion for understanding
+    fr: Curiosité et passion pour la compréhension
+
+# ---------- Application details (Markdown) ----------
+details:
+  en: |
+    Please review the information below carefully based on your situation.
+
+    ## Deadline Submitted Application to Université Laval for Sept. Start Date
+
+    - **International students:** March 1st
+    - **Canadian students:** August 15th
+
+    ## Before You Apply
+
+    Please answer these questions to find the relevant information for your application:
+
+    1. **What position are you applying for?** PhD, Master's research, or Undergraduate research?
+    2. **What is your study visa status?** International or Canadian?
+    3. **Are you currently at Université Laval?**
+
+    ## What to include in your application:
+
+    1. Transcript
+    2. CV
+    3. GPA
+    4. (optional) Letters of recommendation
+
+    ---
+
+    ## PhD and Master's Students
+
+    ### Mila Application
+
+    - **Deadline:** December 1st of year prior to start date.
+    - [Apply here](https://mila.quebec/en/prospective-students-and-postdocs/research-programs/request-supervisor)
+
+    ### To Apply for an NSERC or FRQ Graduate Scholarship with me:
+
+    **For Canadian or International Students:**
+
+    - **FRQ/NSERC scholarships:** Apply before August 15th of the year prior you plan to start.
+    - Send me an email with the following subject: SCHOLARSHIP APPLICATION
+
+    **For International Students:**
+
+    - **FRQ PBEEE scholarship:** Apply before May 15th of the year before you plan to start
+    - Send me an email with the following subject: PBEEE SCHOLARSHIP APPLICATION
+
+    ### Important Note for International Master's Students
+
+    ⚠️ **Please note:** International Master's students are required to pay international tuition fees, which I am unable to cover. Please consider this carefully before applying.
+
+    ---
+
+    ## Undergraduate Students
+
+    ### To Apply for an NSERC Summer Undergraduate Research Scholarship:
+
+    - **Deadline:** February 1st of the same year.
+    - Send me an email with the following subject: USRA APPLICATION
+
+    ### For Université Laval Students
+
+    **To do Research as part of a course:**
+
+    - IFT-3700
+    - GEL-6001 / GEL-6500
+    - Send me an email with the course number as the subject.
+
+    ### For UL and McGill Students
+
+    Volunteer researcher positions available (summer positions preferred).
+
+    - Send me an email with the following subject: RESEARCH VOLUNTEER
+
+    ### For International Students
+
+    **Funding Programs:**
+
+    - **Mitacs Globalink:** Applications open August 5, 2026, and closing on September 16, 2026
+        - Apply here: <https://www.mitacs.ca/our-programs/globalink-research-internship-students/>
+    - **IID International Scholar:** Deadline November 1st of the year before
+        - Send me an email with subject: IID International Scholar Application
+
+    ---
+
+    ## Questions?
+
+    If you have any questions about these opportunities or the application process, please feel free to reach out and use email subject APPLICATION QUESTION.
+  fr: |
+    Veuillez examiner attentivement les informations ci-dessous en fonction de votre situation.
+
+    ## Date limite de soumission de candidature à l'Université Laval pour une rentrée en septembre
+
+    - **Étudiants internationaux :** 1er mars
+    - **Étudiants canadiens :** 15 août
+
+    ## Avant de postuler
+
+    Veuillez répondre à ces questions pour trouver les informations pertinentes pour votre candidature :
+
+    1. **Pour quel poste postulez-vous ?** Doctorat, maîtrise recherche ou recherche de premier cycle ?
+    2. **Quel est votre statut de visa d'études ?** International ou canadien ?
+    3. **Êtes-vous actuellement à l'Université Laval ?**
+
+    ## Quoi inclure dans votre candidature :
+
+    1. Relevé de notes
+    2. CV
+    3. Moyenne générale (GPA)
+    4. (optionnel) Lettres de recommandation
+
+    ---
+
+    ## Étudiants au doctorat et à la maîtrise
+
+    ### Candidature Mila
+
+    - **Date limite :** 1er décembre de l'année précédant la date de début.
+    - [Postulez ici](https://mila.quebec/en/prospective-students-and-postdocs/research-programs/request-supervisor)
+
+    ### Pour postuler à une bourse d'études supérieures CRSNG ou FRQ avec moi :
+
+    **Pour les étudiants canadiens ou internationaux :**
+
+    - **Bourses FRQ/CRSNG :** Postulez avant le 15 août de l'année précédant votre début prévu.
+    - Envoyez-moi un courriel avec le sujet suivant : DEMANDE DE BOURSE
+
+    **Pour les étudiants internationaux :**
+
+    - **Bourse FRQ PBEEE :** Postulez avant le 15 mai de l'année précédant votre début prévu
+    - Envoyez-moi un courriel avec le sujet suivant : DEMANDE DE BOURSE PBEEE
+
+    ### Note importante pour les étudiants internationaux à la maîtrise
+
+    ⚠️ **Veuillez noter :** Les étudiants internationaux à la maîtrise doivent payer les frais de scolarité internationaux, que je ne peux pas couvrir. Veuillez en tenir compte attentivement avant de postuler.
+
+    ---
+
+    ## Étudiants de premier cycle
+
+    ### Pour postuler à une bourse de recherche de premier cycle d'été du CRSNG :
+
+    - **Date limite :** 1er février de la même année.
+    - Envoyez-moi un courriel avec le sujet suivant : DEMANDE BRPC
+
+    ### Pour les étudiants de l'Université Laval
+
+    **Pour faire de la recherche dans le cadre d'un cours :**
+
+    - IFT-3700
+    - GEL-6001 / GEL-6500
+    - Envoyez-moi un courriel avec le numéro du cours comme sujet.
+
+    ### Pour les étudiants de UL et McGill
+
+    Postes de chercheur bénévole disponibles (postes d'été préférés).
+
+    - Envoyez-moi un courriel avec le sujet suivant : BÉNÉVOLE DE RECHERCHE
+
+    ### Pour les étudiants internationaux
+
+    **Programmes de financement :**
+
+    - **Mitacs Globalink :** l'appel de candidatures ouvrira le 5 août 2026 et se terminera le 16 septembre 2026
+        - Postulez ici : <https://www.mitacs.ca/fr-ca/nos-programmes/stage-de-recherche-globalink-etudiants/>
+    - **Boursier international IID :** Date limite 1er novembre de l'année précédente
+        - Envoyez-moi un courriel avec le sujet : Candidature Boursier International IID
+
+    ---
+
+    ## Questions ?
+
+    Si vous avez des questions sur ces opportunités ou le processus de candidature, n'hésitez pas à me contacter et utilisez le sujet de courriel QUESTION SUR LA CANDIDATURE.
+
+# ---------- Important links ----------
+links_title:
+  en: Important Links
+  fr: Liens importants
+links:
+  - url: https://www.ulaval.ca/etudes/programmes/informatique-maitrise-avec-memoire
+    label:
+      en: Master's Program in Computer Science - Université Laval
+      fr: Programme de maîtrise en informatique - Université Laval
+  - url: https://www.ulaval.ca/etudes/programmes/informatique-doctorat
+    label:
+      en: PhD Program in Computer Science - Université Laval
+      fr: Programme de doctorat en informatique - Université Laval
+  - url: https://www.nserc-crsng.gc.ca/students-etudiants/pg-cs/index_eng.asp
+    label:
+      en: NSERC Graduate Scholarships
+      fr: Bourses d'études supérieures du CRSNG
+  - url: https://frq.gouv.qc.ca/en/nature-and-technologies/
+    label:
+      en: FRQNT Scholarships
+      fr: Bourses FRQNT

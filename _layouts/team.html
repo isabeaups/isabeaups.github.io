@@ -1,0 +1,61 @@
+---
+layout: default
+---
+{%- comment -%} Team page. Texts and members: _data/team.yml {%- endcomment -%}
+{%- assign l = page.lang -%}
+{%- assign t = site.data.team -%}
+            <h1>{{ t.heading[l] }}</h1>
+
+            <!-- Principal Investigator -->
+            <section class="content-section">
+                <h2>{{ t.pi_title[l] }}</h2>
+                <div class="team-member-detailed">
+                    <img src="{{ t.pi.photo | relative_url }}" alt="{{ t.pi.name }}">
+                    <div class="member-info">
+                        <h3>{{ t.pi.name }}</h3>
+                        <p class="member-title">{{ t.pi.position[l] }}</p>
+                        <p>{{ t.pi.affiliation[l] }}</p>
+                        {%- if t.pi.research %}
+                        <p><strong>{{ t.labels.research_areas[l] }}</strong> {{ t.pi.research[l] }}</p>
+                        {%- endif %}
+                    </div>
+                </div>
+            </section>
+            {%- for group in t.groups %}
+
+            <section class="content-section">
+                <h2>{{ group.title[l] }}</h2>
+                <div class="team-grid">
+                    {%- for m in group.members %}
+                    <div class="team-member">
+                        {%- if m.photo %}
+                        <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}">
+                        {%- endif %}
+                        <h3>{% if m.url %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
+                        {%- if m.cosupervisor %}
+                        <p class="member-note">{{ t.labels.cosupervised[l] }} <a href="{{ m.cosupervisor.url }}">{{ m.cosupervisor.name }}</a></p>
+                        {%- endif %}
+                        {%- if m.note %}
+                        <p class="member-note">{{ m.note[l] }}</p>
+                        {%- endif %}
+                        {%- if m.research %}
+                        <p class="member-research">{{ t.labels.research_areas[l] }} {{ m.research[l] }}</p>
+                        {%- endif %}
+                    </div>
+                    {%- endfor %}
+                </div>
+            </section>
+            {%- endfor %}
+
+            <!-- Alumni -->
+            <section class="content-section">
+                <h2>{{ t.alumni_title[l] }}</h2>
+                {%- for group in t.alumni %}
+                <h3>{{ group.title[l] }}</h3>
+                <ul class="alumni-list">
+                    {%- for a in group.people %}
+                    <li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %} {{ a.details }} ⸺ <span>{{ a.next[l] }}</span></li>
+                    {%- endfor %}
+                </ul>
+                {%- endfor %}
+            </section>

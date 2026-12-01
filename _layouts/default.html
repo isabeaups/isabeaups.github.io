@@ -1,0 +1,65 @@
+{%- comment -%}
+  Shared layout: <head>, language toggle, navigation and footer.
+  Every page template (_layouts/index.html, research.html, …) uses this layout.
+
+  URLs: French at the root (/research.html), English under /en/ (/en/research.html).
+  The page id is the name of the page's layout (page.layout).
+{%- endcomment -%}
+{%- assign l = page.lang -%}
+{%- assign pd = site.data[page.layout] -%}
+{%- if page.layout == 'index' -%}{%- assign file = '' -%}{%- else -%}{%- assign file = page.layout | append: '.html' -%}{%- endif -%}
+{%- assign fr_url = '/' | append: file -%}
+{%- assign en_url = '/en/' | append: file -%}
+{%- if l == 'en' -%}{%- assign base = '/en/' -%}{%- else -%}{%- assign base = '/' -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ l }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ pd.title[l] }}</title>
+    <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+    <link rel="alternate" hreflang="fr" href="{{ fr_url | absolute_url }}">
+    <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <a href="{{ en_url | relative_url }}" hreflang="en" lang="en" class="lang-btn{% if l == 'en' %} active{% endif %}">EN</a>
+        <a href="{{ fr_url | relative_url }}" hreflang="fr" lang="fr" class="lang-btn{% if l == 'fr' %} active{% endif %}">FR</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="{{ base | relative_url }}" class="nav-title">{{ site.title }}</a>
+            <!-- Mobile menu: a hidden checkbox toggled by the label (no JavaScript needed) -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+            <label for="nav-toggle" class="mobile-menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-menu">
+                {%- for item in site.data.nav %}
+                {%- if item.page == 'index' -%}{%- assign href = base -%}{%- else -%}{%- assign href = base | append: item.page | append: '.html' -%}{%- endif %}
+                <li><a href="{{ href | relative_url }}"{% if href == page.url %} class="active"{% endif %}>{{ item[l] }}</a></li>
+                {%- endfor %}
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+{{ content }}
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
+        </div>
+    </footer>
+</body>
+</html>

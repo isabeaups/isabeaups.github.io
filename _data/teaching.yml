@@ -1,0 +1,75 @@
+# Teaching page (_layouts/teaching.html). Each entry: en / fr.
+
+title:
+  en: Teaching - Isabeau Prémont-Schwarz
+  fr: Enseignement - Isabeau Prémont-Schwarz
+heading:
+  en: Teaching
+  fr: Enseignement
+
+# ---------- Université Laval ----------
+laval_title:
+  en: Université Laval Courses
+  fr: Cours à l'Université Laval
+info_label:
+  en: Info.
+  fr: Info.
+laval_courses:
+  - code: IFT-1004
+    name:
+      en: Algorithms and Programming
+      fr: Algorithmique et programmation
+    description:
+      en: Undergrad introductory Python programming course.
+      fr: Cours de premier cycle d'introduction à la programmation en Python.
+    info_url: https://www.ulaval.ca/etudes/cours/ift-1004-algorithmique-et-programmation
+    links:
+      - url: https://sitescours.monportail.ulaval.ca/ena/site/accueil?idSite=182662
+        label:
+          en: W26 Course website →
+          fr: Site du cours H26 →
+  # - code: IFT-XXXX
+  #   name:
+  #     en: "[Course Name]"
+  #     fr: "[Nom du cours]"
+  #   description:
+  #     en: "[Course description, level (undergraduate/graduate), topics covered]"
+  #     fr: "[Description du cours, niveau (premier cycle/cycles supérieurs), sujets couverts]"
+  #   links:
+  #     - url: "#"
+  #       label:
+  #         en: Course website →
+  #         fr: Site du cours →
+
+# ---------- McGill ----------
+mcgill_title:
+  en: McGill Courses
+  fr: Cours à McGill
+# "text" is the same in both languages.
+mcgill_courses:
+  - name:
+      en: Applied Machine Learning
+      fr: Apprentissage automatique appliqué
+    links:
+      - url: https://www.cs.mcgill.ca/~isabeau/COMP551/F24/index.html
+        text: Syllabus for COMP 551 - Fall 2024
+      - url: https://www.cs.mcgill.ca/~yueli/teaching/COMP551_Winter2024/comp551_winter2024.html
+        text: Syllabus for COMP 551 - Winter 2024
+      - url: https://www.cs.mcgill.ca/~isabeau/COMP551/F23/index.html
+        text: Syllabus for COMP 551 - Fall 2023
+  - name:
+      en: Reinforcement Learning
+      fr: Apprentissage par renforcement
+    links:
+      - url: https://cs.mcgill.ca/~comp579/W25/
+        text: Syllabus for COMP 579 - Winter 2025
+      - url: https://cs.mcgill.ca/~comp579/W24/
+        text: Syllabus for COMP 579 - Winter 2024
+  - name:
+      en: Computer Programming for Physical Sciences and Engineering
+      fr: Programmation pour les sciences et le génie
+    links:
+      - url: https://mycourses2.mcgill.ca/d2l/home/770994
+        text: Syllabus for COMP 208 - Winter 2025
+      - url: https://mycourses2.mcgill.ca/d2l/home/741376
+        text: Syllabus for COMP 208 - Fall 2024
