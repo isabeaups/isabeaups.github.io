@@ -82,6 +82,7 @@ groups:
           en: Reinforcement Learning, Brain inspired AI
           fr: Apprentissage par renforcement, IA inspirée du cerveau
       - name: Ahmed Turkman
+        photo: /photos/ahmed_turkman.jpg
         url: https://www.linkedin.com/in/ahmed-turkman/
         cosupervisors:
           - name: Audrey Durand
