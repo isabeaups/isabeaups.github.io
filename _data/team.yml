@@ -132,7 +132,8 @@ groups:
           en: NeuroAI, Object learning through temporal data
           fr: IA neuro-inspiré, apprentissage d'objet via des données temporelles
       - name: Steven Koniaev
-        url: https://www.linkedin.com/in/steven-koniaev-944ba422a/
+	photo: /photos/StevenKoniaev.jpg
+        url: https://stevenkoniaev.github.io/
         research:
           en: Unsupervised Learning, Brain inspired AI
           fr: Apprentissage non supervisé, IA inspirée du cerveau
