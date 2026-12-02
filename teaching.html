@@ -1,4 +1,88 @@
 ---
-layout: teaching
-lang: fr
+layout: default
 ---
+{%- comment -%} Teaching page. Texts and courses: _data/teaching.yml {%- endcomment -%}
+{%- assign l = page.lang -%}
+{%- assign t = site.data.teaching -%}
+            <h1>{{ t.heading[l] }}</h1>
+
+            <!-- Université Laval -->
+            <section class="content-section">
+                <div class="heading-with-logo">
+                    <h2>{{ t.laval_title[l] }}</h2>
+                    <img src="{{ '/logos/universite-laval.png' | relative_url }}" class="university-logo" alt="Université Laval logo">
+                </div>
+                {%- for c in t.laval_courses %}
+
+                <div class="course-item">
+                    <h3>{{ c.code }}: {{ c.name[l] }}</h3>
+                    {%- if c.description %}
+                    <p>{{ c.description[l] }}</p>
+                    {%- endif %}
+                    {%- if c.info.size == 1 %}
+                    <p><a href="{{ c.info[0].url }}">{{ t.info_label[l] }}</a></p>
+                    {%- elsif c.info.size > 1 %}
+                    <p>{{ t.info_label[l] }}
+                        {%- for i in c.info %} <a href="{{ i.url }}">{{ i.text }}</a>{% unless forloop.last %} ·{% endunless %}{% endfor %}</p>
+                    {%- endif %}
+                    <ul class="simple-list">
+                        {%- for link in c.links %}
+                        <li>{% if link.url != blank %}<a href="{{ link.url }}">{{ link.label[l] }}</a>{% else %}{{ link.label[l] }}{% endif %}</li>
+                        {%- endfor %}
+                    </ul>
+                </div>
+                {%- endfor %}
+            </section>
+
+            <!-- McGill -->
+            <section class="content-section">
+                <div class="heading-with-logo">
+                    <h2>{{ t.mcgill_title[l] }}</h2>
+                    <img src="{{ '/logos/mcgill.jpg' | relative_url }}" class="university-logo" alt="McGill logo">
+                </div>
+                {%- for c in t.mcgill_courses %}
+                <h3>{{ c.name[l] }}</h3>
+                <ul class="simple-list">
+                    {%- for link in c.links %}
+                    <li><a href="{{ link.url }}"><b>{{ link.text }}</b></a></li>
+                    {%- endfor %}
+                </ul>
+                {%- endfor %}
+            </section>
+
+{% comment %}
+==================== Disabled content (kept from the previous version, old data-en/data-fr format) ====================
+
+---- Teaching Philosophy ----
+<section class="content-section">
+    <h2 data-en="Teaching Philosophy" data-fr="Philosophie d'enseignement">Teaching Philosophy</h2>
+    <p data-en="[Describe your approach to teaching, what you believe is important in education, how you engage students, etc.]"
+       data-fr="[Décrivez votre approche de l'enseignement, ce que vous croyez important dans l'éducation, comment vous engagez les étudiants, etc.]">
+        [Describe your approach to teaching, what you believe is important in education, how you engage students, etc.]
+    </p>
+</section>
+
+---- Office Hours ----
+<section class="content-section">
+    <h2 data-en="Office Hours" data-fr="Heures de bureau">Office Hours</h2>
+    <p><strong data-en="When:" data-fr="Quand :">When:</strong>
+        <span data-en="[Day] from [Time] to [Time]" data-fr="[Jour] de [Heure] à [Heure]">[Day] from [Time] to [Time]</span>
+    </p>
+    <p><strong data-en="Where:" data-fr="Où :">Where:</strong>
+        <span data-en="[Building], Room [XXX]" data-fr="[Pavillon], Local [XXX]">[Building], Room [XXX]</span>
+    </p>
+    <p data-en="Or by appointment - please email me to schedule a meeting."
+       data-fr="Ou sur rendez-vous - veuillez m'écrire pour planifier une rencontre.">
+        Or by appointment - please email me to schedule a meeting.
+    </p>
+</section>
+
+---- Teaching Resources ----
+<section class="content-section">
+    <h2 data-en="Teaching Resources" data-fr="Ressources pédagogiques">Teaching Resources</h2>
+    <p data-en="[Optional: Links to lecture notes, tutorials, code repositories, etc.]"
+       data-fr="[Optionnel : Liens vers des notes de cours, tutoriels, dépôts de code, etc.]">
+        [Optional: Links to lecture notes, tutorials, code repositories, etc.]
+    </p>
+</section>
+{% endcomment %}
