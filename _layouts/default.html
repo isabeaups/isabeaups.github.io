@@ -17,7 +17,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ pd.title[l] }}</title>
-    <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+    <!-- ?v=… changes at every build, so browsers load the new CSS instead of a cached copy -->
+    <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     <link rel="alternate" hreflang="fr" href="{{ fr_url | absolute_url }}">
     <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
 </head>
