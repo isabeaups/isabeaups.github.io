@@ -171,9 +171,10 @@ groups:
     members:
       - name: Samy Mammeri
         photo: /photos/samy.jpg
+        url: https://www.linkedin.com/in/samymammeri/
         note:
-          en: "Currently: Research Fellow at OpenAI"
-          fr: "Actuellement: Research Fellow à OpenAI"
+          en: "Degree on pause to be Research Fellow at OpenAI"
+          fr: "Études en pause pour être Research Fellow à OpenAI"
         research:
           en: Open-endedness, open-ended learning
           fr: Systèmes ouverts, apprentissage sans-bornes
