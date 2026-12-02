@@ -202,6 +202,7 @@ alumni:
       fr: Étudiants à la maîtrise
     people:
       - name: Nicolas Leblanc
+        url: https://www.linkedin.com/in/nicolas-leblanc-b862891b3/
         details: Poly Mtl – (2024 - 2025)
         next:
           en: Quantitative Analyst at MAG Energy Solutions
@@ -211,6 +212,7 @@ alumni:
       fr: Étudiants au bac
     people:
       - name: Zhiheng Zhu
+        url: https://www.linkedin.com/in/zhzhu777/
         details: McGill – (2025)
         next:
           en: Master's in Computer Science at the University of Maryland
