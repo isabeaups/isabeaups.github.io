@@ -16,13 +16,18 @@ layout: default
 
                 <div class="course-item">
                     <h3>{{ c.code }}: {{ c.name[l] }}</h3>
+                    {%- if c.description %}
                     <p>{{ c.description[l] }}</p>
-                    {%- if c.info_url %}
-                    <p><a href="{{ c.info_url }}">{{ t.info_label[l] }}</a></p>
+                    {%- endif %}
+                    {%- if c.info.size == 1 %}
+                    <p><a href="{{ c.info[0].url }}">{{ t.info_label[l] }}</a></p>
+                    {%- elsif c.info.size > 1 %}
+                    <p>{{ t.info_label[l] }}
+                        {%- for i in c.info %} <a href="{{ i.url }}">{{ i.text }}</a>{% unless forloop.last %} ·{% endunless %}{% endfor %}</p>
                     {%- endif %}
                     <ul class="simple-list">
                         {%- for link in c.links %}
-                        <li><a href="{{ link.url }}">{{ link.label[l] }}</a></li>
+                        <li>{% if link.url != blank %}<a href="{{ link.url }}">{{ link.label[l] }}</a>{% else %}{{ link.label[l] }}{% endif %}</li>
                         {%- endfor %}
                     </ul>
                 </div>
