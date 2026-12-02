@@ -4,9 +4,10 @@
 #   name          (required)
 #   photo         path to the photo, e.g. /photos/name.jpg
 #   url           personal page / LinkedIn (omit for no link)
-#   cosupervisor  name + url (shows "Co-supervised with: …")
+#   cosupervisors list of name + url (shows "Co-supervised with: …")
 #   note          en / fr  (e.g. program, current position)
 #   research      en / fr  (shown after "Research Areas:")
+# Without a photo, a grey placeholder is shown.
 
 title:
   en: Team - Isabeau Prémont-Schwarz
@@ -59,21 +60,35 @@ groups:
       - name: Varun Dhanraj
         photo: /photos/varun_dhanraj.jpg
         url: https://www.linkedin.com/in/varun-dhanraj
-        # cosupervisor:
-        #   name: François Pomerleau
-        #   url: https://norlab.ulaval.ca/people/f_pomerleau/
+        # cosupervisors:
+        #   - name: François Pomerleau
+        #     url: https://norlab.ulaval.ca/people/f_pomerleau/
         research:
           en: Combinatorial Generalization, Neuro-Symbolic Representations
           fr: Généralisation combinatoire, représentations neuro-symboliques
       - name: Luc Coupal
         photo: /photos/luc_coupal.png
         url: https://www.linkedin.com/in/luc-coupal/
-        cosupervisor:
-          name: François Pomerleau
-          url: https://norlab.ulaval.ca/people/f_pomerleau/
+        cosupervisors:
+          - name: François Pomerleau
+            url: https://norlab.ulaval.ca/people/f_pomerleau/
         research:
           en: Robotics, Time Series
           fr: Robotique, séries chronologiques
+      - name: Zacharie Garnier-Cuchet
+        photo: /photos/zacharie.jpeg
+        url: https://zachariegarniercuchet.github.io/
+        research:
+          en: Reinforcement Learning, Brain inspired AI
+          fr: Apprentissage par renforcement, IA inspirée du cerveau
+      - name: Ahmed Turkman
+        url: https://www.linkedin.com/in/ahmed-turkman/
+        cosupervisors:
+          - name: Audrey Durand
+            url: https://audurand.github.io/
+        research:
+          en: Reinforcement Learning, Brain inspired AI
+          fr: Apprentissage par renforcement, IA inspirée du cerveau
       # - name: Javad Khorramdel
       #   photo: /photos/javad.png
       #   research:
@@ -101,9 +116,9 @@ groups:
       - name: Élodie Côté-Gauthier
         photo: /photos/elodie.jpeg
         url: https://www.linkedin.com/in/%C3%A9lodie-c%C3%B4t%C3%A9-gauthier-elodiecg0318-8005752a1/
-        cosupervisor:
-          name: Doina Precup
-          url: https://www.cs.mcgill.ca/~dprecup/
+        cosupervisors:
+          - name: Doina Precup
+            url: https://www.cs.mcgill.ca/~dprecup/
         research:
           en: Reinforcement Learning, HRL, Successor Features, Eigen-options
           fr: Apprentissage par renforcement, apprentissage par renforcement hiérarchique, attributs successifs, options-propres
@@ -116,6 +131,38 @@ groups:
         research:
           en: NeuroAI, Object learning through temporal data
           fr: IA neuro-inspiré, apprentissage d'objet via des données temporelles
+      - name: Steven Koniaev
+        url: https://www.linkedin.com/in/steven-koniaev-944ba422a/
+        research:
+          en: Unsupervised Learning, Brain inspired AI
+          fr: Apprentissage non supervisé, IA inspirée du cerveau
+      - name: Jada Ke Thompson
+        url: https://www.linkedin.com/in/jadakethompson/
+        cosupervisors:
+          - name: Suresh Krishna
+            url: https://m2b3.github.io/
+          - name: Doina Precup
+            url: https://www.cs.mcgill.ca/~dprecup/
+        research:
+          en: Reinforcement Learning, Active vision
+          fr: Apprentissage par renforcement, vision active
+      - name: Kateri Duranceau
+        photo: /photos/kateri-durenceau.jpeg
+        url: https://www.linkedin.com/in/kateri-duranceau-211109297/
+        cosupervisors:
+          - name: Boris Knyaz
+            url: https://bknyaz.github.io/
+        research:
+          en: Weight Space Learning
+          fr: Apprentissage dans l'espace des poids
+      - name: Maxime Ouimet
+        photo: /photos/maximeouimet.jpg
+        cosupervisors:
+          - name: Anthony Deschênes
+            url: https://sites.google.com/view/adeschenes/home
+        research:
+          en: Combinatorial Generalization, ML for Industry
+          fr: Généralisation combinatoire, apprentissage automatique pour l'industrie
 
   - title:
       en: Undergraduate Students
@@ -129,11 +176,6 @@ groups:
         research:
           en: Open-endedness, open-ended learning
           fr: Systèmes ouverts, apprentissage sans-bornes
-      - name: Zhiheng Zhu
-        photo: /photos/zhiheng_zhu.jpg
-        research:
-          en: Optimization in ML
-          fr: Optimisation en apprentissage automatique
 
 # ---------- Alumni ----------
 alumni_title:
@@ -163,6 +205,15 @@ alumni:
         next:
           en: Quantitative Analyst at MAG Energy Solutions
           fr: Analyste quantitatif à MAG Energy Solutions
+  - title:
+      en: Undergraduate Students
+      fr: Étudiants au bac
+    people:
+      - name: Zhiheng Zhu
+        details: McGill – (2025)
+        next:
+          en: Master's in Computer Science at the University of Maryland
+          fr: Maîtrise en informatique à l'Université du Maryland
   # - title:
   #     en: Interns/RAs
   #     fr: Stagiaires/Assistants de recherche

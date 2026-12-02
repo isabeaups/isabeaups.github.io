@@ -30,10 +30,13 @@ layout: default
                     <div class="team-member">
                         {%- if m.photo %}
                         <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}">
+                        {%- else %}
+                        <div class="photo-placeholder" aria-hidden="true"></div>
                         {%- endif %}
                         <h3>{% if m.url %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</h3>
-                        {%- if m.cosupervisor %}
-                        <p class="member-note">{{ t.labels.cosupervised[l] }} <a href="{{ m.cosupervisor.url }}">{{ m.cosupervisor.name }}</a></p>
+                        {%- if m.cosupervisors %}
+                        <p class="member-note">{{ t.labels.cosupervised[l] }}
+                            {%- for c in m.cosupervisors %} {% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}{% unless forloop.last %},{% endunless %}{% endfor %}</p>
                         {%- endif %}
                         {%- if m.note %}
                         <p class="member-note">{{ m.note[l] }}</p>
@@ -54,7 +57,7 @@ layout: default
                 <h3>{{ group.title[l] }}</h3>
                 <ul class="alumni-list">
                     {%- for a in group.people %}
-                    <li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %} {{ a.details }} ⸺ <span>{{ a.next[l] }}</span></li>
+                    <li>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.details %} {{ a.details }}{% endif %} ⸺ <span>{{ a.next[l] }}</span></li>
                     {%- endfor %}
                 </ul>
                 {%- endfor %}

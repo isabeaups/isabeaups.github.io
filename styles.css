@@ -372,6 +372,17 @@ ul {
     margin-bottom: 0.8rem;
 }
 
+/* Shown when a member has no photo yet */
+.photo-placeholder {
+    width: 100%;
+    max-width: 200px;
+    aspect-ratio: 1;
+    border-radius: 4px;
+    margin-bottom: 0.8rem;
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+}
+
 .team-member h3 {
     font-size: 1.1rem;
     margin-top: 0;
