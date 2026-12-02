@@ -14,7 +14,30 @@ laval_title:
 info_label:
   en: Info.
   fr: Info.
+# Fields per course:
+#   code, name (en/fr), description (en/fr, optional)
+#   info: list of official course pages. One entry → shown as "Info.";
+#         several → "Info." followed by each entry's "text".
+#   links: course websites, newest edition first. Leave url empty ("") to
+#          show the label without a link (e.g. website not available yet).
 laval_courses:
+  - code: IFT-4034/7034
+    name:
+      en: Algorithms of the Brain
+      fr: Les algorithmes du cerveau
+    description:
+      en: A course at the intersection of AI and computational neuroscience.
+      fr: Un cours à l’intersection de l'intelligence artificielle et des neurosciences computationnelles.
+    info:
+      - url: https://kiosque.ulaval.ca/etudes/cours/ift-4034-les-algorithmes-du-cerveau
+        text: IFT-4034
+      - url: https://kiosque.ulaval.ca/etudes/cours/ift-7034-les-algorithmes-du-cerveau
+        text: IFT-7034
+    links:
+      - url: ""
+        label:
+          en: W27 Course website →
+          fr: Site du cours H27 →
   - code: IFT-1004
     name:
       en: Algorithms and Programming
@@ -22,8 +45,13 @@ laval_courses:
     description:
       en: Undergrad introductory Python programming course.
       fr: Cours de premier cycle d'introduction à la programmation en Python.
-    info_url: https://www.ulaval.ca/etudes/cours/ift-1004-algorithmique-et-programmation
+    info:
+      - url: https://www.ulaval.ca/etudes/cours/ift-1004-algorithmique-et-programmation
     links:
+      - url: https://www.brioeducation.ca/sites/qbjrgph909/
+        label:
+          en: F26 Course website →
+          fr: Site du cours A26 →
       - url: https://sitescours.monportail.ulaval.ca/ena/site/accueil?idSite=182662
         label:
           en: W26 Course website →
