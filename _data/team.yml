@@ -139,6 +139,7 @@ groups:
           en: Unsupervised Learning, Brain inspired AI
           fr: Apprentissage non supervisé, IA inspirée du cerveau
       - name: Jada Ke Thompson
+        photo: /photos/JadaKe.jpeg
         url: https://www.linkedin.com/in/jadakethompson/
         cosupervisors:
           - name: Suresh Krishna
